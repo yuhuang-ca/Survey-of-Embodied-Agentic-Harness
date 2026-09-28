@@ -29,3 +29,7 @@ for robot learning and deployment. We further distinguish semantic task verifica
 physical safety assurance, which require different evidence. The resulting synthesis identifies execution
 contracts, compositional evaluation, bounded adaptation, and explicit human authority as priorities for reliable
 long-horizon physical intelligence.
+
+https://engrxiv.org/preprint/view/8297
+
+Sep 24，2026
